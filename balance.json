@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "visibility": "public",
+  "updatedAt": "2026-12-31T13:23:18+05:30",
+  "currency": "INR",
+  "bankBalance": {
+    "crores": 10000,
+    "inr": 100000000000,
+    "formatted": "₹10,000 Cr INR",
+    "expanded": "₹1,00,00,00,00,000"
+  },
+  "nextPurchases": [
+    {
+      "id": 1,
+      "name": "Audi SQ9",
+      "category": "Luxury Performance SUV",
+      "estimatedInrCrores": 1.8,
+      "priceDisplay": "~₹1.80 Cr",
+      "priceNote": "Estimated ex-showroom; expected CBU launch late 2027",
+      "status": "upcoming"
+    },
+    {
+      "id": 2,
+      "name": "Sony A1 II Camera",
+      "category": "Flagship Mirrorless Camera",
+      "estimatedInrCrores": 0.059999,
+      "priceDisplay": "₹5,99,990",
+      "priceNote": "Official India MRP (body only)",
+      "status": "available"
+    },
+    {
+      "id": 3,
+      "name": "Phoenix Kessaku — 7 BHK Palatial",
+      "category": "Ultra-Luxury Residence",
+      "location": "Rajajinagar, Bengaluru",
+      "estimatedInrCroresRange": [27, 35],
+      "estimatedInrCroresMidpoint": 31,
+      "priceDisplay": "~₹27 – ₹35+ Cr",
+      "priceNote": "Approx. range for 12,000–13,000+ sq. ft., excl. stamp duty & registration",
+      "status": "ready-to-move"
+    }
+  ]
+}
